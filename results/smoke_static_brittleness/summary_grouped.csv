@@ -1,0 +1,9 @@
+dataset,heterogeneity,attack,f_true,clipping,static_c,mean_max_accuracy,std_max_accuracy,mean_final_accuracy,std_final_accuracy,runs
+fashion_mnist,high,label_flip,3,static,0.02,0.1474,,0.1474,,1
+fashion_mnist,high,label_flip,3,static,0.2,0.1697,,0.1697,,1
+fashion_mnist,high,label_flip,3,static,2.0,0.3356,,0.3356,,1
+fashion_mnist,high,label_flip,3,static,20.0,0.4149,,0.4149,,1
+fashion_mnist,high,sign_flip,3,static,0.02,0.143,,0.143,,1
+fashion_mnist,high,sign_flip,3,static,0.2,0.1653,,0.1653,,1
+fashion_mnist,high,sign_flip,3,static,2.0,0.3395,,0.3395,,1
+fashion_mnist,high,sign_flip,3,static,20.0,0.1767,,0.1767,,1

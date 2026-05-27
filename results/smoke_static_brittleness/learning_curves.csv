@@ -1,0 +1,13 @@
+dataset,heterogeneity,attack,seed,f_true,clipping,static_c,resolved_f_arc,step,accuracy,max_accuracy_so_far
+fashion_mnist,high,sign_flip,1,3,none,,3,20,0.1767,0.1767
+fashion_mnist,high,sign_flip,1,3,arc,,3,20,0.2969,0.2969
+fashion_mnist,high,sign_flip,1,3,static,0.02,3,20,0.143,0.143
+fashion_mnist,high,sign_flip,1,3,static,0.2,3,20,0.1653,0.1653
+fashion_mnist,high,sign_flip,1,3,static,2.0,3,20,0.3395,0.3395
+fashion_mnist,high,sign_flip,1,3,static,20.0,3,20,0.1767,0.1767
+fashion_mnist,high,label_flip,1,3,none,,3,20,0.4149,0.4149
+fashion_mnist,high,label_flip,1,3,arc,,3,20,0.328,0.328
+fashion_mnist,high,label_flip,1,3,static,0.02,3,20,0.1474,0.1474
+fashion_mnist,high,label_flip,1,3,static,0.2,3,20,0.1697,0.1697
+fashion_mnist,high,label_flip,1,3,static,2.0,3,20,0.3356,0.3356
+fashion_mnist,high,label_flip,1,3,static,20.0,3,20,0.4149,0.4149

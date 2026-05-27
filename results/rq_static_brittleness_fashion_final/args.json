@@ -1,0 +1,23 @@
+{
+  "attacks": [
+    "sign_flip",
+    "label_flip",
+    "foe_adaptive",
+    "alie_adaptive"
+  ],
+  "dataset": "fashion_mnist",
+  "device": "cpu",
+  "heterogeneity": [
+    "high",
+    "extreme"
+  ],
+  "outdir": "results/rq_static_brittleness_fashion_final",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "steps": 1000
+}

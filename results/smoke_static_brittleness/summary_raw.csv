@@ -1,0 +1,13 @@
+dataset,heterogeneity,alpha,attack,seed,n_workers,f_true,f_arc,f_aggregator,clipping,static_c,steps,batch_size,lr,beta,weight_decay,eval_every,use_nnm,device,adaptive_attack_taus,resolved_f_arc,resolved_f_aggregator,max_accuracy,final_accuracy
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,none,,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.1767,0.1767
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,arc,,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.2969,0.2969
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,static,0.02,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.143,0.143
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,static,0.2,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.1653,0.1653
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,static,2.0,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.3395,0.3395
+fashion_mnist,high,0.1,sign_flip,1,15,3,3,3,static,20.0,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.1767,0.1767
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,none,,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.4149,0.4149
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,arc,,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.328,0.328
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,static,0.02,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.1474,0.1474
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,static,0.2,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.1697,0.1697
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,static,2.0,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.3356,0.3356
+fashion_mnist,high,0.1,label_flip,1,15,3,3,3,static,20.0,20,25,0.1,0.9,0.0001,50,True,cpu,"(0.5, 1.0, 2.0, 5.0, 10.0)",3,3,0.4149,0.4149

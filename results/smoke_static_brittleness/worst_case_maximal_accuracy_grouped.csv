@@ -1,0 +1,5 @@
+dataset,heterogeneity,f_true,clipping,static_c,resolved_f_arc,resolved_f_aggregator,mean_worst_case_maximal_accuracy,std_worst_case_maximal_accuracy,mean_worst_case_final_accuracy,std_worst_case_final_accuracy,runs
+fashion_mnist,high,3,static,0.02,3,3,0.143,,0.143,,1
+fashion_mnist,high,3,static,0.2,3,3,0.1653,,0.1653,,1
+fashion_mnist,high,3,static,2.0,3,3,0.3356,,0.3356,,1
+fashion_mnist,high,3,static,20.0,3,3,0.1767,,0.1767,,1

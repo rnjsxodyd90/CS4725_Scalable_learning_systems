@@ -1,0 +1,32 @@
+{
+  "attacks": [
+    "sign_flip",
+    "label_flip",
+    "foe_adaptive",
+    "alie_adaptive"
+  ],
+  "dataset": "mnist",
+  "device": "cpu",
+  "f_arc_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "f_true": 3,
+  "heterogeneity": [
+    "high",
+    "extreme"
+  ],
+  "misspecify_system": false,
+  "outdir": "results/rq_f_misspecification_mnist_final",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "steps": 1000
+}

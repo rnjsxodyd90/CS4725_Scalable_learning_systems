@@ -1,0 +1,16 @@
+{
+  "attacks": [
+    "sign_flip",
+    "label_flip"
+  ],
+  "dataset": "fashion_mnist",
+  "device": "cpu",
+  "heterogeneity": [
+    "high"
+  ],
+  "outdir": "results/smoke_static_brittleness",
+  "seeds": [
+    1
+  ],
+  "steps": 20
+}
