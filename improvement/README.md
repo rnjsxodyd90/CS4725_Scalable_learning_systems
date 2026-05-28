@@ -56,7 +56,7 @@ python -m improvement.experiments.rq_improved_clipping `
   --outdir results/smoke_improved_clipping
 ```
 
-## Main paper experiment: improved clipping vs ARC
+## Main paper experiment: improved clipping vs ARCj
 
 ```bash
 python -m improvement.experiments.rq_improved_clipping `
@@ -106,10 +106,11 @@ The experiment scripts save two files that are useful for plots:
 - `learning_curves.csv`: test accuracy over training steps.
 - `clip_diagnostics.csv`: clipping thresholds selected during training.
 
-The plotting script is:
-
+### Split per Attack
 ```bash
 python -m improvement.scripts.plot_learning_curves `
   --curves results/rq_improved_clipping_mnist_final/learning_curves.csv `
-  --out results/rq_improved_clipping_mnist_final/learning_curves.png
+  --outdir results/rq_improved_clipping_mnist_final/plots_arc_vs_best `
+  --category arc_vs_best `
+  --split-by attack
 ```

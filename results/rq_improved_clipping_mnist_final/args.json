@@ -1,0 +1,44 @@
+{
+  "attacks": [
+    "sign_flip",
+    "label_flip",
+    "mimic",
+    "foe_adaptive",
+    "alie_adaptive"
+  ],
+  "dataset": "mnist",
+  "device": "cpu",
+  "f_true": 3,
+  "gap_z": 3.0,
+  "heterogeneity": [
+    "high",
+    "extreme"
+  ],
+  "iqr_lambda": 1.5,
+  "mad_lambda": 2.5,
+  "methods": [
+    "arc",
+    "fa_mad",
+    "fa_iqr",
+    "fa_gap",
+    "fa_cos_mad",
+    "static",
+    "none"
+  ],
+  "min_clip_quantile": 0.5,
+  "outdir": "results/rq_improved_clipping_mnist_final",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "static_c_values": [
+    0.02,
+    0.2,
+    2.0,
+    20.0
+  ],
+  "steps": 1000
+}
