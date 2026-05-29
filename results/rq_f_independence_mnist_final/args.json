@@ -1,0 +1,40 @@
+{
+  "arc_fixed_f": 3,
+  "attacks": [
+    "sign_flip",
+    "label_flip",
+    "mimic",
+    "foe_adaptive",
+    "alie_adaptive"
+  ],
+  "dataset": "mnist",
+  "device": "cpu",
+  "f_true_values": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "gap_z": 3.0,
+  "heterogeneity": [
+    "high",
+    "extreme"
+  ],
+  "iqr_lambda": 1.5,
+  "mad_lambda": 2.5,
+  "methods": [
+    "arc_correct",
+    "arc_fixed",
+    "fa_mad",
+    "fa_iqr",
+    "fa_gap",
+    "fa_cos_mad",
+    "none"
+  ],
+  "min_clip_quantile": 0.5,
+  "outdir": "results/rq_f_independence_mnist_final",
+  "seeds": [
+    1
+  ],
+  "steps": 200
+}
