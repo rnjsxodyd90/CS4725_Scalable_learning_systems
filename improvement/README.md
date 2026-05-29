@@ -56,6 +56,24 @@ python -m improvement.experiments.rq_improved_clipping `
   --outdir results/smoke_improved_clipping
 ```
 
+## Paper-match grid (MNIST and Fashion-MNIST)
+
+Runs both datasets with the paper's setup, with the f-agnostic methods added next to ARC and static C.
+
+```bash
+python -m improvement.experiments.rq_paper_match \
+  --device cpu \
+  --steps 1000 \
+  --seeds 1 2 3 4 5 \
+  --outroot results/rq_paper_match
+```
+
+To run a single dataset only:
+
+```bash
+python -m improvement.experiments.rq_paper_match --datasets fashion_mnist
+```
+
 ## Main paper experiment: improved clipping vs ARCj
 
 ```bash
