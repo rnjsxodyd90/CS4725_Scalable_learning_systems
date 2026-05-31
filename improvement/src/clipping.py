@@ -69,7 +69,7 @@ def Adaptive_arc_clipping(vectors):
     #calculate difference in gradient direction
     G = vectors
     G_norm = F.normalize(G, p=2, dim=1)
-    cos_sim = G_norm @ G_norm.T
+    #cos_sim = G_norm @ G_norm.T
 
     #angles = torch.rad2deg(torch.acos(cos_sim.clamp(-1.0, 1.0)))
 
