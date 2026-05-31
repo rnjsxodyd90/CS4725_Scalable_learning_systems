@@ -1,0 +1,19 @@
+{
+  "attacks": [
+    "sign_flip",
+    "label_flip",
+    "foe_adaptive",
+    "alie_adaptive"
+  ],
+  "dataset": "mnist",
+  "device": "cuda",
+  "heterogeneity": [
+    "high",
+    "extreme"
+  ],
+  "outdir": "results/rq_static_brittleness",
+  "seeds": [
+    0
+  ],
+  "steps": 50
+}

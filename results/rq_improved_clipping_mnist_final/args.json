@@ -4,24 +4,22 @@
     "label_flip",
     "mimic",
     "foe_adaptive",
-    "alie_adaptive"
+    "alie_adaptive\n"
   ],
   "dataset": "mnist",
-  "device": "cpu",
+  "device": "cuda",
   "f_true": 3,
   "gap_z": 3.0,
   "heterogeneity": [
     "high",
-    "extreme"
+    "extreme\n"
   ],
   "iqr_lambda": 1.5,
   "mad_lambda": 2.5,
   "methods": [
+    "Adaptive_arc_clipping",
     "arc",
     "fa_mad",
-    "fa_iqr",
-    "fa_gap",
-    "fa_cos_mad",
     "static",
     "none"
   ],
@@ -29,10 +27,7 @@
   "outdir": "results/rq_improved_clipping_mnist_final",
   "seeds": [
     1,
-    2,
-    3,
-    4,
-    5
+    2
   ],
   "static_c_values": [
     0.02,

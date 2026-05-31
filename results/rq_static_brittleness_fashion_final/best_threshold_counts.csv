@@ -1,0 +1,11 @@
+dataset,heterogeneity,attack,f_true,best_static_c,count
+fashion_mnist,extreme,alie_adaptive,3,0.2,4
+fashion_mnist,extreme,alie_adaptive,3,2.0,1
+fashion_mnist,extreme,foe_adaptive,3,20.0,5
+fashion_mnist,extreme,label_flip,3,20.0,5
+fashion_mnist,extreme,sign_flip,3,20.0,5
+fashion_mnist,high,alie_adaptive,3,2.0,4
+fashion_mnist,high,alie_adaptive,3,20.0,1
+fashion_mnist,high,foe_adaptive,3,20.0,5
+fashion_mnist,high,label_flip,3,20.0,5
+fashion_mnist,high,sign_flip,3,20.0,5

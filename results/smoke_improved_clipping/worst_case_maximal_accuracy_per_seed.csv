@@ -1,0 +1,9 @@
+dataset,heterogeneity,f_true,seed,clipping,static_c,resolved_f_arc,worst_case_maximal_accuracy,worst_case_final_accuracy,attacks_included,num_attacks
+mnist,high,3,1,Adaptive_arc_clipping,,3,0.2606,0.2606,"label_flip,sign_flip",2
+mnist,high,3,1,arc,,3,0.2041,0.2041,"label_flip,sign_flip",2
+mnist,high,3,1,fa_mad,,3,0.2122,0.2122,"label_flip,sign_flip",2
+mnist,high,3,1,none,,3,0.223,0.223,"label_flip,sign_flip",2
+mnist,high,3,1,static,0.02,3,0.0917,0.0917,"label_flip,sign_flip",2
+mnist,high,3,1,static,0.2,3,0.0977,0.0977,"label_flip,sign_flip",2
+mnist,high,3,1,static,2.0,3,0.147,0.147,"label_flip,sign_flip",2
+mnist,high,3,1,static,20.0,3,0.223,0.223,"label_flip,sign_flip",2

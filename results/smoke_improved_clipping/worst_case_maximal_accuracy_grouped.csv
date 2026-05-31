@@ -1,0 +1,9 @@
+dataset,heterogeneity,f_true,clipping,static_c,resolved_f_arc,mean_worst_case_maximal_accuracy,std_worst_case_maximal_accuracy,mean_worst_case_final_accuracy,std_worst_case_final_accuracy,runs
+mnist,high,3,Adaptive_arc_clipping,,3,0.2606,,0.2606,,1
+mnist,high,3,arc,,3,0.2041,,0.2041,,1
+mnist,high,3,fa_mad,,3,0.2122,,0.2122,,1
+mnist,high,3,none,,3,0.223,,0.223,,1
+mnist,high,3,static,0.02,3,0.0917,,0.0917,,1
+mnist,high,3,static,0.2,3,0.0977,,0.0977,,1
+mnist,high,3,static,2.0,3,0.147,,0.147,,1
+mnist,high,3,static,20.0,3,0.223,,0.223,,1

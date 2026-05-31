@@ -1,0 +1,9 @@
+dataset,heterogeneity,f_true,clipping,static_c,resolved_f_arc,resolved_f_aggregator,mean_worst_case_maximal_accuracy,std_worst_case_maximal_accuracy,mean_worst_case_final_accuracy,std_worst_case_final_accuracy,runs
+fashion_mnist,extreme,3,static,0.02,3,3,0.15038,0.03205802551624164,0.13864,0.03632716614325979,5
+fashion_mnist,extreme,3,static,0.2,3,3,0.32444,0.012301138158723383,0.32122,0.013277688051765666,5
+fashion_mnist,extreme,3,static,2.0,3,3,0.41766,0.03130204466165109,0.31054,0.07104609771127476,5
+fashion_mnist,extreme,3,static,20.0,3,3,0.39062,0.04576064903385878,0.10564,0.012611423393098814,5
+fashion_mnist,high,3,static,0.02,3,3,0.22074,0.04273163933199847,0.19895999999999997,0.04424548564543053,5
+fashion_mnist,high,3,static,0.2,3,3,0.49144,0.06602838783432471,0.491,0.06698126603760188,5
+fashion_mnist,high,3,static,2.0,3,3,0.61414,0.07782989785423076,0.51342,0.19964701851016958,5
+fashion_mnist,high,3,static,20.0,3,3,0.62666,0.06447459189479218,0.13235999999999998,0.07235915975189318,5
