@@ -93,7 +93,7 @@ def Adaptive_arc_clipping(vectors):
 
     f_arc = (est_k_size + est_k_angle) / 2
 
-    k = k = math.floor(2.0 * (f_arc / n) * (n - f_arc))
+    k = math.floor(2.0 * (f_arc / n) * (n - f_arc))
     k = min(max(k,0), n-1)
 
     threshold = sorted_norms[k].item()
