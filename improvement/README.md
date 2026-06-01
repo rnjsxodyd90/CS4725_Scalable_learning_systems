@@ -56,22 +56,37 @@ python -m improvement.experiments.rq_improved_clipping `
   --outdir results/smoke_improved_clipping
 ```
 
-## Paper-match grid (MNIST and Fashion-MNIST)
+## Paper reproduction (Figures 2, 3, 4)
 
-Runs both datasets with the paper's setup, with the f-agnostic methods added next to ARC and static C.
+Three scripts cover the paper's main experiments. Default methods are paper-only (`arc`, `static`, `none`); pass `--methods` to add fa_* variants.
+
+All Fashion-MNIST and Figures 3/4 runs use CWTM o NNM only. The paper also reports CWMed, GM, and Multi-Krum but we don't implement them; this should be stated as a limitation in the report.
+
+Figure 2 — n=15, f in {3, 4}, all 3 heterogeneity levels, both datasets:
 
 ```bash
-python -m improvement.experiments.rq_paper_match \
-  --device cpu \
-  --steps 1000 \
-  --seeds 1 2 3 4 5 \
-  --outroot results/rq_paper_match
+python -m improvement.experiments.rq_paper_figure2 \
+  --device cpu --steps 1000 --seeds 1 2 3 4 5
 ```
 
-To run a single dataset only:
+Figure 3 — MNIST learning curves under FOE, n=11, f=1, alpha in {0.5, 0.1, extreme}, plus DSGD baseline:
 
 ```bash
-python -m improvement.experiments.rq_paper_match --datasets fashion_mnist
+python -m improvement.experiments.rq_paper_figure3 \
+  --device cpu --steps 1000 --seeds 1 2 3 4 5
+```
+
+Figure 4 — worst-case maximal accuracy, n=11 (4a) and n=10+f (4b):
+
+```bash
+python -m improvement.experiments.rq_paper_figure4 \
+  --device cpu --steps 1000 --seeds 1 2 3 4 5
+```
+
+To run all three from the reproduction side:
+
+```bash
+python -m reproduction.run_paper_experiments
 ```
 
 ## Main paper experiment: improved clipping vs ARCj
